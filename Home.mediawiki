@@ -1,3 +1,6 @@
 ==Welcome to the Language_Modelling-NTU wiki!==
-* One
-* Two
+Learnings:
+* Only the last hidden state is returned by the LSTM.
+* Flipping is considered in autograd.
+
+Currently using an ensemble of forward and reverse LMs to predict middle word. Combining predictions by assuming the left and right halves of the sentence as bag-of-words. Thus, adding the prediction probabilities outputted by the LSTMs as they are log-probabilities (Bengio et. al 2003)  
