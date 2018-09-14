@@ -1,10 +1,12 @@
 ==Welcome to the Language_Modelling-NTU wiki!==
 ===Learnings===
-* Only the last hidden state is returned by the LSTM.
+* Only the last hidden state is returned separately by the LSTM along with the cell state.
 * Flipping is considered in autograd.
 
 ===Current Status===
 Currently using an ensemble of forward and reverse LMs to predict middle word. Combining predictions by assuming the left and right halves of the sentence as bag-of-words. Thus, averaging the prediction probabilities outputted by the LSTMs after softmax as they give better results  
+
+Also using a jointly trained model to give predictions.
 
 ===Future plans and TODO===
 * Take all outputs and use attention mechanism
